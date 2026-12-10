@@ -590,6 +590,7 @@ We welcome contributions from the community to help maintain and expand this too
 | [Interviews Chat](https://www.interviews.chat/)       | AI interview prep                | Personalized interview assistance  | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow) |
 | [Interview Solver](https://interviewsolver.com)       | AI coding interview assistant    | Live coding interview help         | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow) |
 | [Exam Samurai](https://www.examsamur.ai/)             | AI exam generator                | Automated exam creation            | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow) |
+| [Unive AI](https://unive.ai/?utm_source=github&utm_medium=listing&utm_campaign=awesome-ai-toolkit) | AI admissions tutor for US college applicants | Application review, essay grading, admission chances | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow) |
 
 ### 🖼️ Image and Video Tools
 
