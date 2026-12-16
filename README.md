@@ -567,6 +567,7 @@ We welcome contributions from the community to help maintain and expand this too
 | [FinChat](https://finchat.io/)                                  | AI financial Q&A            | Company and investor information | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)   |
 | [GummySearch](https://gummysearch.com/)                         | AI-based customer research  | Reddit-based market research     | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)   |
 | [Compass](https://www.getwhys.io/compass)                       | AI-driven SaaS research     | SaaS question answering          | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)   |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Multilingual health reference & clinical AI toolkit | 5 Agent Skills (`SKILL.md`), zero-auth Remote MCP (`https://healthvietnam.com/mcp`), 16 core (41 web) calculators | ![Free](https://img.shields.io/badge/Free-Available-brightgreen) |
 
 ### 💼 Business and Productivity
 
