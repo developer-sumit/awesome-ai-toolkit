@@ -397,6 +397,7 @@ We welcome contributions from the community to help maintain and expand this too
 | [Adzooma](https://www.adzooma.com/) 📈   | PPC campaign management automation | AI insights for Google, Microsoft, and Facebook Ads | ![Pricing](https://img.shields.io/badge/Free%20tier-Available-green) ![Paid](https://img.shields.io/badge/Paid-Available-blue)  |
 | [Albert AI](https://albert.ai/) 🤖       | Autonomous AI-driven advertising   | Manage cross-channel digital advertising campaigns  | ![Pricing](https://img.shields.io/badge/Pricing-Custom-yellow)                                                                  |
 | [AdEspresso](https://adespresso.com/) 💡 | AI-based ad optimization           | Manage and scale Facebook and Google ad campaigns   | ![Pricing](https://img.shields.io/badge/Free%20trial-Available-green) ![Paid](https://img.shields.io/badge/Paid-Available-blue) |
+| [Sprites](https://www.sprites.ai/) 🚀 | AI ads agent | Makes image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit | ![Paid](https://img.shields.io/badge/Paid-Available-blue) |
 
 ### 📊 Analytics
 
