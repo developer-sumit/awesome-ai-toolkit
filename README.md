@@ -307,15 +307,16 @@ We welcome contributions from the community to help maintain and expand this too
 
 | Service                                  | Description                           | Features                                                               |
 | ---------------------------------------- | ------------------------------------- | ---------------------------------------------------------------------- |
-| [RunwayML](https://runwayml.com/)        | AI-powered video creation suite       | ![Free Tier](https://img.shields.io/badge/Free%20Tier-Available-green) |
-| [Synthesia](https://www.synthesia.io/)   | AI video creation from text           | ![Paid](https://img.shields.io/badge/Paid-Available-blue)              |
-| [Rephrase AI](https://www.rephrase.ai/)  | Hyper-personalized video creation     | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
-| [Hour One](https://hourone.ai/)          | Text-to-video with virtual presenters | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
-| [D-ID](https://www.d-id.com/)            | Talking avatar creator                | ![Free Tier](https://img.shields.io/badge/Free%20Tier-Available-green) |
-| [ShortVideoGen](https://shortgen.video/) | Short video creator with audio        | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
-| [Clipwing](https://clipwing.pro/)        | Long video to short clips tool        | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
-| [Recast Studio](https://recast.studio)   | AI podcast marketing assistant        | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
 | [Based AI](https://www.basedlabs.ai/)    | Intuitive AI video creation interface | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
+| [Clipwing](https://clipwing.pro/)        | Long video to short clips tool        | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
+| [D-ID](https://www.d-id.com/)            | Talking avatar creator                | ![Free Tier](https://img.shields.io/badge/Free%20Tier-Available-green) |
+| [Hour One](https://hourone.ai/)          | Text-to-video with virtual presenters | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
+| [LobbyClip](https://www.lobbyclip.com/) | Two photos to 1–15 second duo clips, including portrait output; friends, couples or pets | ![Paid](https://img.shields.io/badge/Paid-Available-blue) |
+| [Recast Studio](https://recast.studio)   | AI podcast marketing assistant        | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
+| [Rephrase AI](https://www.rephrase.ai/)  | Hyper-personalized video creation     | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
+| [RunwayML](https://runwayml.com/)        | AI-powered video creation suite       | ![Free Tier](https://img.shields.io/badge/Free%20Tier-Available-green) |
+| [ShortVideoGen](https://shortgen.video/) | Short video creator with audio        | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
+| [Synthesia](https://www.synthesia.io/)   | AI video creation from text           | ![Paid](https://img.shields.io/badge/Paid-Available-blue)              |
 
 ### 🎙️ Voice AI and Speech Synthesis
 
