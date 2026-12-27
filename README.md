@@ -356,6 +356,7 @@ We welcome contributions from the community to help maintain and expand this too
 | [Jasper AI](https://www.jasper.ai/) ✍️   | AI-based copywriting tool              | Generate blog posts, social media updates, ad copy      | ![Pricing](https://img.shields.io/badge/Pricing-Custom-yellow)                                                                  |
 | [Phrasee](https://www.phrasee.co/) 💬    | AI-powered marketing message generator | Optimize email and social media copy                    | ![Pricing](https://img.shields.io/badge/Pricing-Custom-yellow)                                                                  |
 | [Copy.ai](https://www.copy.ai/) 📄       | AI-powered copywriting assistant       | Generate ad copy, product descriptions, website content | ![Pricing](https://img.shields.io/badge/Free%20trial-Available-green) ![Paid](https://img.shields.io/badge/Paid-Available-blue) |
+| [Sofia](https://www.sofia-post.com/en) | Social caption writing assistant | Draft from photos and schedule posts in WhatsApp | ![Pricing](https://img.shields.io/badge/Free%20Tier-Available-green) ![Paid](https://img.shields.io/badge/Paid-Available-blue) |
 | [Writesonic](https://writesonic.com/) 🖋️ | AI writing assistant                   | Marketing content, blogs, sales copy generation         | ![Pricing](https://img.shields.io/badge/Free%20trial-Available-green) ![Paid](https://img.shields.io/badge/Paid-Available-blue) |
 
 ### 🎯 Personalization
