@@ -307,6 +307,7 @@ We welcome contributions from the community to help maintain and expand this too
 
 | Service                                  | Description                           | Features                                                               |
 | ---------------------------------------- | ------------------------------------- | ---------------------------------------------------------------------- |
+| [GenPlenty](https://genplenty.com/)      | Animate stills with camera directions | ![Paid](https://img.shields.io/badge/Paid-Available-blue)              |
 | [RunwayML](https://runwayml.com/)        | AI-powered video creation suite       | ![Free Tier](https://img.shields.io/badge/Free%20Tier-Available-green) |
 | [Synthesia](https://www.synthesia.io/)   | AI video creation from text           | ![Paid](https://img.shields.io/badge/Paid-Available-blue)              |
 | [Rephrase AI](https://www.rephrase.ai/)  | Hyper-personalized video creation     | ![Pricing](https://img.shields.io/badge/Pricing-Varies-yellow)         |
